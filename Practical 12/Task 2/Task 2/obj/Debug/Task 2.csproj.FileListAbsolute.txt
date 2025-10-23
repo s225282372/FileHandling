@@ -1,0 +1,8 @@
+C:\Users\masel\Desktop\WRAV102 HOME\WRAV201 PRACTICALS\Practical 12\Task 2\Task 2\bin\Debug\Task 2.exe.config
+C:\Users\masel\Desktop\WRAV102 HOME\WRAV201 PRACTICALS\Practical 12\Task 2\Task 2\bin\Debug\Task 2.exe
+C:\Users\masel\Desktop\WRAV102 HOME\WRAV201 PRACTICALS\Practical 12\Task 2\Task 2\bin\Debug\Task 2.pdb
+C:\Users\masel\Desktop\WRAV102 HOME\WRAV201 PRACTICALS\Practical 12\Task 2\Task 2\obj\Debug\Task 2.csproj.AssemblyReference.cache
+C:\Users\masel\Desktop\WRAV102 HOME\WRAV201 PRACTICALS\Practical 12\Task 2\Task 2\obj\Debug\Task 2.csproj.SuggestedBindingRedirects.cache
+C:\Users\masel\Desktop\WRAV102 HOME\WRAV201 PRACTICALS\Practical 12\Task 2\Task 2\obj\Debug\Task 2.csproj.CoreCompileInputs.cache
+C:\Users\masel\Desktop\WRAV102 HOME\WRAV201 PRACTICALS\Practical 12\Task 2\Task 2\obj\Debug\Task 2.exe
+C:\Users\masel\Desktop\WRAV102 HOME\WRAV201 PRACTICALS\Practical 12\Task 2\Task 2\obj\Debug\Task 2.pdb
